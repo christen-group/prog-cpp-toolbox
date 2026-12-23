@@ -10,7 +10,7 @@
 
 ## Why it matters
 
-What problem it solves in scientific computing, and where it is used in the group's projects.
+What problem it solves in scientific computing, and where it is typically used.
 
 ## Minimal example
 

@@ -10,7 +10,7 @@
 
 ## Why it matters
 
-Scientific data are often grids, matrices or fields. Storing them in one contiguous block (rather than as a vector of vectors) keeps the memory compact and cache-friendly; `mdspan` adds readable index syntax `x[r, c]` without any cost. Used in `ca-motif-fingerprinting` (`grid.hpp`) for all lattices.
+Scientific data are often grids, matrices or fields. Storing them in one contiguous block (rather than as a vector of vectors) keeps the memory compact and cache-friendly; `mdspan` adds readable index syntax `x[r, c]` without any cost.
 
 ## Minimal example
 

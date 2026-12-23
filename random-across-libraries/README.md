@@ -10,7 +10,7 @@
 
 ## Why it matters
 
-A stochastic simulation is reproducible only if the same seed gives the same random numbers. With the same engine and seed, but different standard libraries (GCC's libstdc++ on Linux, libc++ with Clang and on macOS, MSVC on Windows), the distributions can turn identical engine output into different numbers. The same program with the same seed then gives different trajectories on different systems, which is correct behaviour by the standard, but surprising. In the motif-fingerprinting project, the before-and-after comparison of a code change had to use the same standard library for exactly this reason.
+A stochastic simulation is reproducible only if the same seed gives the same random numbers. With the same engine and seed, but different standard libraries (GCC's libstdc++ on Linux, libc++ with Clang and on macOS, MSVC on Windows), the distributions can turn identical engine output into different numbers. The same program with the same seed then gives different trajectories on different systems, which is correct behaviour by the standard, but surprising. Comparing the output of a program before and after a code change therefore needs the same standard library, or random-number code that does not depend on it.
 
 ## Minimal example
 

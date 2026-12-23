@@ -10,7 +10,7 @@
 
 ## Why it matters
 
-Lookup tables (transition probabilities, neighbourhood counts, motif codes), physical constants and derived parameters can be computed once by the compiler instead of at every program start, and checked by `static_assert` before the program ever runs. It also documents intent: a `constexpr` table cannot be changed by mistake.
+Lookup tables (transition probabilities, neighbourhood counts, codes of local configurations), physical constants and derived parameters can be computed once by the compiler instead of at every program start, and checked by `static_assert` before the program ever runs. It also documents intent: a `constexpr` table cannot be changed by mistake.
 
 ## Minimal example
 
@@ -50,7 +50,7 @@ neighbourhoods with 9 live cells:   1   (binomial(9, 9) = 1)
 ## Exercises
 
 1. Print `binomial(70, 35)`; the result is wrong. Why? (Hint: the intermediate product `r * (n − k + i)` exceeds 2⁶⁴, and unsigned arithmetic wraps around silently.) Change `std::uint64_t` to `std::int64_t` and make it a `constexpr` variable: now the compiler refuses, because signed overflow is undefined behaviour.
-2. Build the motif-code weights 3⁰, 3¹, …, 3⁹ as a `constexpr` array and check one with `static_assert`.
+2. Build the powers 2⁰, 2¹, …, 2¹⁵ as a `constexpr` array and check one with `static_assert`.
 
 ## References
 
